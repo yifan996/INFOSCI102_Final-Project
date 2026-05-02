@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WorkVoice | Company Evaluation Dashboard</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div class="hero-left card">
+        <span class="badge">★ Python-based market review prototype</span>
+        <h1>Job seeker company review board</h1>
+        <div class="hero-decor"><span class="decor-pill">🏢 Company reviews</span><span class="decor-pill">📊 Multi-dimensional ratings</span><span class="decor-pill">🧭 Better job decisions</span></div>
+        <p>This website collects, summarizes, and displays users’ evaluations of companies. It is designed to reduce information asymmetry by turning scattered user reviews into clear, multi-dimensional scorecards that job seekers can compare quickly.</p>
+      </div>
+      <div class="hero-right">
+        <div class="stat-card card"><div class="stat-icon">🏢</div><div class="stat-num" id="companyCount">0</div><div class="stat-label">Companies</div></div>
+        <div class="stat-card card"><div class="stat-icon">💬</div><div class="stat-num" id="reviewCount">0</div><div class="stat-label">User evaluations</div></div>
+        <div class="stat-card card"><div class="stat-icon">⭐</div><div class="stat-num">5</div><div class="stat-label">Main dimensions</div></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2>📊 Company evaluation results</h2>
+          <p>Each company is visualized across diversity, growth potential, work-life balance, management style, and interview experience.</p>
+          <div class="legend-row"><span class="legend-chip">🌈 Diversity</span><span class="legend-chip">📈 Growth</span><span class="legend-chip">☕ Balance</span><span class="legend-chip">🧑‍💼 Management</span><span class="legend-chip">🗣️ Interview</span></div>
+        </div>
+        <div class="sort-box">
+          <label for="sortBy">Sort by</label>
+          <select id="sortBy">
+            <option value="overall">Overall</option>
+            <option value="diversity">Diversity</option>
+            <option value="growth">Growth potential</option>
+            <option value="wlb">Work-life balance</option>
+            <option value="management">Management style</option>
+            <option value="interview">Interview experience</option>
+          </select>
+        </div>
+      </div>
+      <div id="companyCards" class="cards"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2>⚖️ Compare two companies</h2>
+          <p>Select two companies and compare their scorecards side by side.</p>
+        </div>
+      </div>
+      <div class="card form-card">
+        <div class="compare-grid">
+          <div>
+            <label for="compareA">Company A</label>
+            <select id="compareA"></select>
+          </div>
+          <div>
+            <label for="compareB">Company B</label>
+            <select id="compareB"></select>
+          </div>
+          <div class="compare-action">
+            <button id="compareBtn" type="button">Compare companies</button>
+          </div>
+        </div>
+        <div id="compareResult" class="compare-result"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2>✍️ Submit a new evaluation</h2>
+          <p>Input both numerical ratings and a natural-language paragraph.</p>
+        </div>
+      </div>
+      <div class="card form-card">
+        <form id="reviewForm">
+          <div class="form-grid">
+            <div>
+              <label for="companyId">Company</label>
+              <select id="companyId" required></select>
+            </div>
+            <div>
+              <label for="reviewer">Reviewer</label>
+              <input id="reviewer" type="text" placeholder="e.g. Intern, Applicant, Analyst" />
+            </div>
+            <div>
+              <label for="diversity">🌈 Diversity</label>
+              <div class="slider-row"><input id="diversity" type="range" min="0" max="5" step="0.1" value="3.0" required /><span id="diversityValue" class="slider-value">3.0</span></div>
+            </div>
+            <div>
+              <label for="growth">📈 Growth potential</label>
+              <div class="slider-row"><input id="growth" type="range" min="0" max="5" step="0.1" value="3.0" required /><span id="growthValue" class="slider-value">3.0</span></div>
+            </div>
+            <div>
+              <label for="wlb">☕ Work-life balance</label>
+              <div class="slider-row"><input id="wlb" type="range" min="0" max="5" step="0.1" value="3.0" required /><span id="wlbValue" class="slider-value">3.0</span></div>
+            </div>
+            <div>
+              <label for="management">🧑‍💼 Management style</label>
+              <div class="slider-row"><input id="management" type="range" min="0" max="5" step="0.1" value="3.0" required /><span id="managementValue" class="slider-value">3.0</span></div>
+            </div>
+            <div>
+              <label for="interview">🗣️ Interview experience</label>
+              <div class="slider-row"><input id="interview" type="range" min="0" max="5" step="0.1" value="3.0" required /><span id="interviewValue" class="slider-value">3.0</span></div>
+            </div>
+            <div class="full">
+              <label for="comment">Written evaluation</label>
+              <textarea id="comment" rows="5" placeholder="Write your experience here..." required></textarea>
+            </div>
+          </div>
+          <div class="form-actions"><button type="submit">Submit evaluation</button></div>
+          <div id="formMessage" class="form-message"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="reviewModal" class="modal hidden">
+    <div class="modal-content card">
+      <div class="modal-header">
+        <div>
+          <h2 id="modalTitle">Company reviews</h2>
+          <p id="modalSubtitle">Detailed user evaluations</p>
+        </div>
+        <button id="closeModalBtn" class="secondary-btn">Close</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

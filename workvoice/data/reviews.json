@@ -1,0 +1,92 @@
+[
+  {
+    "companyId": "bytebridge",
+    "reviewer": "Product Intern",
+    "diversity": 2.8,
+    "growth": 4.3,
+    "wlb": 1.9,
+    "management": 2.5,
+    "interview": 3.0,
+    "comment": "I learned a lot very quickly, but the workload was heavy and the pressure felt constant. The team was smart, although support from managers was limited."
+  },
+  {
+    "companyId": "bytebridge",
+    "reviewer": "Software Engineer",
+    "diversity": 2.6,
+    "growth": 4.2,
+    "wlb": 2.1,
+    "management": 2.7,
+    "interview": 3.1,
+    "comment": "The projects were strong and the growth was real, but overtime was common. Good if you want fast development, not ideal if you care about balance."
+  },
+  {
+    "companyId": "marketmint",
+    "reviewer": "Brand Intern",
+    "diversity": 3.6,
+    "growth": 3.7,
+    "wlb": 3.4,
+    "management": 3.5,
+    "interview": 3.9,
+    "comment": "The culture felt more human than many internet companies. Good mentorship and decent work-life balance, though salary was not a major highlight."
+  },
+  {
+    "companyId": "marketmint",
+    "reviewer": "Marketing Associate",
+    "diversity": 3.7,
+    "growth": 3.8,
+    "wlb": 3.3,
+    "management": 3.4,
+    "interview": 3.8,
+    "comment": "A creative team with decent exposure and mentoring. Work can be presentation-heavy, but overall the environment feels manageable."
+  },
+  {
+    "companyId": "northstar",
+    "reviewer": "Analyst",
+    "diversity": 3.1,
+    "growth": 4.4,
+    "wlb": 2.0,
+    "management": 3.3,
+    "interview": 3.0,
+    "comment": "Strong brand and strong growth potential, but the long hours and travel make the work style quite intense. Good for career acceleration, less good for balance."
+  },
+  {
+    "companyId": "cloudnest",
+    "reviewer": "Backend Engineer",
+    "diversity": 3.8,
+    "growth": 4.1,
+    "wlb": 4.0,
+    "management": 4.1,
+    "interview": 3.8,
+    "comment": "Probably the healthiest engineering culture I have seen. Expectations are clear, managers are respectful, and the pace feels sustainable."
+  },
+  {
+    "companyId": "cloudnest",
+    "reviewer": "Data Analyst Applicant",
+    "diversity": 3.7,
+    "growth": 4.0,
+    "wlb": 3.9,
+    "management": 4.0,
+    "interview": 4.3,
+    "comment": "The interview process was organized and transparent. The company gave a stable, thoughtful impression and seemed like a good long-term option."
+  },
+  {
+    "companyId": "pulsemedia",
+    "reviewer": "Content Strategist",
+    "diversity": 3.3,
+    "growth": 3.4,
+    "wlb": 2.5,
+    "management": 2.8,
+    "interview": 3.5,
+    "comment": "Fast-moving and young, but priorities changed a lot and the process could feel chaotic. Good for exposure, though not very stable."
+  },
+  {
+    "companyId": "greenbasket",
+    "reviewer": "Operations Specialist",
+    "diversity": 3.4,
+    "growth": 3.6,
+    "wlb": 3.7,
+    "management": 4.0,
+    "interview": 3.8,
+    "comment": "Not the flashiest company, but it feels structured and supportive. A practical and steady place for people who value stability."
+  }
+]

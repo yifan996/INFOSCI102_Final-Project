@@ -1,0 +1,38 @@
+[
+  {
+    "id": "bytebridge",
+    "name": "ByteBridge",
+    "industry": "Tech",
+    "city": "Shanghai"
+  },
+  {
+    "id": "marketmint",
+    "name": "MarketMint",
+    "industry": "Consumer",
+    "city": "Hangzhou"
+  },
+  {
+    "id": "northstar",
+    "name": "NorthStar Consulting",
+    "industry": "Consulting",
+    "city": "Beijing"
+  },
+  {
+    "id": "cloudnest",
+    "name": "CloudNest",
+    "industry": "Tech",
+    "city": "Shenzhen"
+  },
+  {
+    "id": "pulsemedia",
+    "name": "PulseMedia",
+    "industry": "Media",
+    "city": "Shanghai"
+  },
+  {
+    "id": "greenbasket",
+    "name": "GreenBasket",
+    "industry": "Retail",
+    "city": "Guangzhou"
+  }
+]
